@@ -9,5 +9,5 @@ rfriends3を起動すると、以下のような画面が表示されます。
 どの場面でも「rfriends3」をクリックすると、この画面に戻ります。  
   
 なお、マウスではクリック、タッチパネルではタッチですが、このめにゅあるではクリックで統一しています。   
-
-![1](https://github.com/user-attachments/assets/dddbb074-c25a-4add-9417-cc1f3e5cc7c8)
+  
+![0](https://github.com/user-attachments/assets/c7f9dfef-892b-4503-a56e-299f638dd230)
