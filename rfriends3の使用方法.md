@@ -15,9 +15,10 @@ rfriends3の使用方法について記述していきます。
   
 現在放送中および放送予定の番組一覧が表示されます。  
 放送中の場合は先頭に＊が表示されます。  
+予約したい番組を選択し録音予約を選択します。
 ![2](https://github.com/user-attachments/assets/347c55d0-3b2e-4c4f-a7af-46ecc9a73725)
   
-予約したい番組を選択し予約を選択します。  
+  
 ![3](https://github.com/user-attachments/assets/b17b20d0-a10f-4dd5-91f8-d9a5f242bfd6)
   
 「メニュー - ラジコ - 予約一覧」を選択します。  
