@@ -1,3 +1,3 @@
-*[[home1]]  
-  *[[home2]]  
-    *[[home3]]  
+* [[home1]]  
+  * [[home2]]  
+    * [[home3]]  
