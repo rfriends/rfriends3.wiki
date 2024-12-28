@@ -17,14 +17,20 @@
 ### 7.2.1 放送局選択  
 ApplePodcastをラジオの放送局別に選択します。
 ![p3](https://github.com/user-attachments/assets/737310a5-1a46-4bdc-a5fa-8406987b1772)
+  
+選択した放送局のPodcast一覧を表示します。
+![a1](https://github.com/user-attachments/assets/11c9ee03-c69e-487d-b409-1020ec658208)
 
 ### 7.2.2 番組検索  
 ApplePodcast内のPodcastを検索します。
 ![p4](https://github.com/user-attachments/assets/33eb42d1-2fcd-4b59-9412-e589d5636e25)
-
+  
 ### 7.2.3 ランキング  
 ApplePodcastを現在のランキング別に選択します。
 ![p5](https://github.com/user-attachments/assets/62b2244a-b99e-4cc2-bc57-afa3d6aca40c)
+  
+選択したカテゴリ
+![a2](https://github.com/user-attachments/assets/afbebede-71ae-4874-804c-a9ea3ec27277)
 
 ## 7.3 Audee  
 ### 7.3.1 選択  
