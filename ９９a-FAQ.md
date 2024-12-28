@@ -1,6 +1,12 @@
 ## FAQ一覧    
 以下にFAQを追加していきます。    
-  
+
+### Windows11 24H2にするとrfriendsのsambaサーバにアクセスできなくなりました。  
+Windows11 24H2にするとセキュリティが厳しくなりrfriendsのsambaサーバにゲストアクセスできなくなります。  
+以下のサイトを参考に対処してください。  
+　　
+https://www.iodata.jp/support/qanda/answer/s33570.htm
+   
 ### ラジコのエリアフリーには対応していますか？  
 対応しています。ラジコプレミアムの契約が必要です。  
   
