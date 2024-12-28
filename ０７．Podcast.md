@@ -1,9 +1,8 @@
 ## 7.1 プリセット  
 プリセットしているPodcast関連の機能です。
 ### 7.1.1 選択  
-プ
+プリセットしているPodcastを選択します。
 ![p1](https://github.com/user-attachments/assets/3b4c90a3-1e92-4f22-a595-3929ab227e5f)
-リセットしているPodcastを選択します。
 
 ### 7.1.2 編集  
 プリセットしているPodcastを編集します。
