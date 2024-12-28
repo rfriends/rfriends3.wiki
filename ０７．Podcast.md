@@ -15,11 +15,16 @@
 プリセットしているPodcastを一括録音します。
 ## 7.2 Apple 
 ### 7.2.1 放送局選択  
-ApplePodcastをラジオの放送局別に選択します。
+ApplePodcastをラジオの放送局別に選択します。  
+  
+地域を選択します。  
 ![p3](https://github.com/user-attachments/assets/737310a5-1a46-4bdc-a5fa-8406987b1772)
   
-選択した放送局のPodcast一覧を表示します。
+選択した地域の放送局一覧を表示します。
 ![a1](https://github.com/user-attachments/assets/11c9ee03-c69e-487d-b409-1020ec658208)
+  
+選択した放送局のPodcast一覧を表示します。  
+![hou](https://github.com/user-attachments/assets/1f92ff04-9632-42d3-945b-d6c97644c675)
 
 ### 7.2.2 番組検索  
 ApplePodcast内のPodcastを検索します。
