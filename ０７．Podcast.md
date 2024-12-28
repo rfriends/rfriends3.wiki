@@ -58,13 +58,13 @@ AudeePodcastを現在のランキング別に選択します。
 ジャンルを選択します。  
 ![p9](https://github.com/user-attachments/assets/ffccb083-402c-411b-b336-61adba56d155)
   
-Podcastを選択します。 
+Podcastを選択します。   
 ![o1](https://github.com/user-attachments/assets/275f13ec-0f0a-4f13-8d15-3c306b0c7194)
   
-選択したPodcastのエピソード一覧を表示します。　　
+選択したPodcastのエピソード一覧を表示します。  　　
 ![n1](https://github.com/user-attachments/assets/547fc34d-509e-4384-94d3-0eb5b7c16fc5)
   
-選択したPodcastのエピソード一覧を表示します。　　
+聴取を選択した場合、以下のような画面が表示されます。  　　
 ![n2](https://github.com/user-attachments/assets/b6c27795-46fb-41b4-8389-3f3c4d61b44e)
   
 ## 7.5 録音データ再生  
