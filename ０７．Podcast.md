@@ -1,29 +1,49 @@
 ## 7.1 プリセット  
 プリセットしているPodcast関連の機能です。
 ### 7.1.1 選択  
-プリセットしているPodcastを選択します。
+プ
+![p1](https://github.com/user-attachments/assets/3b4c90a3-1e92-4f22-a595-3929ab227e5f)
+リセットしているPodcastを選択します。
+
 ### 7.1.2 編集  
 プリセットしているPodcastを編集します。
+![p2](https://github.com/user-attachments/assets/aab589dc-22ca-4eed-ab91-f6bb9d588ffe)
+
 ### 7.1.3 初期化  
 プリセットしているPodcastを初期化します。
+
 ### 7.1.4 一括録音  
 プリセットしているPodcastを一括録音します。
 ## 7.2 Apple 
 ### 7.2.1 放送局選択  
 ApplePodcastをラジオの放送局別に選択します。
+![p3](https://github.com/user-attachments/assets/737310a5-1a46-4bdc-a5fa-8406987b1772)
+
 ### 7.2.2 番組検索  
 ApplePodcast内のPodcastを検索します。
+![p4](https://github.com/user-attachments/assets/33eb42d1-2fcd-4b59-9412-e589d5636e25)
+
 ### 7.2.3 ランキング  
 ApplePodcastを現在のランキング別に選択します。
+![p5](https://github.com/user-attachments/assets/62b2244a-b99e-4cc2-bc57-afa3d6aca40c)
+
 ## 7.3 Audee  
 ### 7.3.1 選択  
 AudeePodcastを選択します。
+![p6](https://github.com/user-attachments/assets/e82a2aea-68ce-4838-bc70-a6ed015c9dd6)
+
 ### 7.3.2 検索  
 AudeePodcast内のPodcastを検索します。
+![p7](https://github.com/user-attachments/assets/bf9fe4fa-cc4d-4443-8530-32c232247704)
+
 ### 7.3.3 人気    
 AudeePodcastを現在のランキング別に選択します。
+![p8](https://github.com/user-attachments/assets/c3314fbf-c89b-42ee-8f43-c2fc34333c47)
+
 ## 7.4 ニッポン放送  
 ニッポン放送のPodcastを選択します。
+![p9](https://github.com/user-attachments/assets/ffccb083-402c-411b-b336-61adba56d155)
+
 ## 7.5 録音データ再生  
 録音しているPodcastを再生します
-
+![p10](https://github.com/user-attachments/assets/a184c995-a3fa-4339-8134-ce67cfb57e6b)
