@@ -59,7 +59,7 @@ AudeePodcastを現在のランキング別に選択します。
 ![p9](https://github.com/user-attachments/assets/ffccb083-402c-411b-b336-61adba56d155)
   
 Podcastを選択します。   
-![o1](https://github.com/user-attachments/assets/275f13ec-0f0a-4f13-8d15-3c306b0c7194)
+![clip_58](https://github.com/user-attachments/assets/196ddee6-fe06-4a36-a33c-f2ff3b07ed38)
   
 選択したPodcastのエピソード一覧を表示します。  　　
 ![n1](https://github.com/user-attachments/assets/547fc34d-509e-4384-94d3-0eb5b7c16fc5)
