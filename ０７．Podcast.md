@@ -28,10 +28,12 @@ ApplePodcast内のPodcastを検索します。
 ### 7.2.3 ランキング  
 ApplePodcastを現在のランキング別に選択します。
 ![p5](https://github.com/user-attachments/assets/62b2244a-b99e-4cc2-bc57-afa3d6aca40c)
-  
-選択したカテゴリ
+    
+選択したカテゴリ  
 ![a2](https://github.com/user-attachments/assets/afbebede-71ae-4874-804c-a9ea3ec27277)
+  
 
+  
 ## 7.3 Audee  
 ### 7.3.1 選択  
 AudeePodcastを選択します。
