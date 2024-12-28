@@ -53,17 +53,20 @@ AudeePodcastを現在のランキング別に選択します。
 ![p8](https://github.com/user-attachments/assets/c3314fbf-c89b-42ee-8f43-c2fc34333c47)
 
 ## 7.4 ニッポン放送  
-ニッポン放送のPodcastを選択します。
+ニッポン放送のPodcastを選択します。  
+  
+ジャンルを選択します。  
 ![p9](https://github.com/user-attachments/assets/ffccb083-402c-411b-b336-61adba56d155)
   
+Podcastを選択します。 
 ![o1](https://github.com/user-attachments/assets/275f13ec-0f0a-4f13-8d15-3c306b0c7194)
   
-
+選択したPodcastのエピソード一覧を表示します。　　
 ![n1](https://github.com/user-attachments/assets/547fc34d-509e-4384-94d3-0eb5b7c16fc5)
   
+選択したPodcastのエピソード一覧を表示します。　　
 ![n2](https://github.com/user-attachments/assets/b6c27795-46fb-41b4-8389-3f3c4d61b44e)
   
-
 ## 7.5 録音データ再生  
 録音しているPodcastを再生します
 ![p10](https://github.com/user-attachments/assets/a184c995-a3fa-4339-8134-ce67cfb57e6b)
