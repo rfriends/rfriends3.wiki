@@ -20,7 +20,10 @@ rfriends3を起動すると、以下のような画面が表示されます。
   
 ![01](https://github.com/user-attachments/assets/0256fb86-d1e5-448a-8dd8-13eb51540b3b)  
   
-順に、  
+| | |
+| :--- | :--- |
+| a | b |
+| c | d | 
 ホーム:「rfriends3」と同様に、この画面に戻ります  
 Webdav:webdav機能が有効の場合に表示され、クリックすると、webdav画面に遷移します  
 [xxxxx]:実行しているマシンのホスト名が表示されます  
