@@ -14,9 +14,9 @@
 ![ito3](https://github.com/user-attachments/assets/8051b798-9821-467e-ad35-ba3b8de7198f)
 
 ### 7.1.2 編集  
-プリセットしているPodcastを編集します。
-![p2](https://github.com/user-attachments/assets/aab589dc-22ca-4eed-ab91-f6bb9d588ffe)
-
+プリセットしているPodcastを編集します。  
+![he](https://github.com/user-attachments/assets/8671c9a8-1975-45bc-8c3f-cf9e6727ba8b)
+  
 ### 7.1.3 初期化  
 プリセットしているPodcastを初期化します。
 
