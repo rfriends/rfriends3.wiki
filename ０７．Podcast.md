@@ -1,8 +1,17 @@
 ## 7.1 プリセット  
 プリセットしているPodcast関連の機能です。
 ### 7.1.1 選択  
-プリセットしているPodcastを選択します。
-![p1](https://github.com/user-attachments/assets/3b4c90a3-1e92-4f22-a595-3929ab227e5f)
+プリセットしているPodcastを選択します。  
+![puri](https://github.com/user-attachments/assets/be5c839a-1abd-404a-8dc3-5c8ca31c953e)
+  
+選択したPodcastのエピソード一覧を表示します。（例）  
+![ito](https://github.com/user-attachments/assets/94f05406-221f-434d-95cc-14c9fc284af2)
+  
+選択したPodcastのエピソード一覧を表示します。（例）  
+![ito2](https://github.com/user-attachments/assets/43a43f19-fdc5-4a35-a573-bf2a6a6767f4)
+  
+選択したエピソードを表示します。（例）  
+![ito3](https://github.com/user-attachments/assets/8051b798-9821-467e-ad35-ba3b8de7198f)
 
 ### 7.1.2 編集  
 プリセットしているPodcastを編集します。
