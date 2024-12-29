@@ -4,10 +4,10 @@
 プリセットしているPodcastを選択します。  
 ![puri](https://github.com/user-attachments/assets/be5c839a-1abd-404a-8dc3-5c8ca31c953e)
   
-選択したPodcastのエピソード一覧を表示します。（例）  
+選択したPodcastのページ一覧を表示します。（例）  
 ![ito](https://github.com/user-attachments/assets/94f05406-221f-434d-95cc-14c9fc284af2)
   
-選択したPodcastのエピソード一覧を表示します。（例）  
+選択したPodcastのページのエピソード一覧を表示します。（例）  
 ![ito2](https://github.com/user-attachments/assets/43a43f19-fdc5-4a35-a573-bf2a6a6767f4)
   
 選択したエピソードを表示します。（例）  
