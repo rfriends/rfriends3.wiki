@@ -1,6 +1,14 @@
 ## FAQ一覧    
 以下にFAQを追加していきます。    
-
+  
+### Webアクセスすると、access denied!と表示されます。  
+redhat系の場合、SELinuxが有効の場合に発生します。  
+SELinuxを無効にしてください。  
+  
+### rfriendsのサイトにアクセスできません。  
+httpsでアクセスしていませんか？  
+httpでアクセスしてください。  
+  
 ### Windows11 24H2にするとsambaサーバにアクセスできなくなりました。  
 Windows11 24H2にするとセキュリティが厳しくなりrfriends3のsambaサーバにゲストアクセスできなくなります。  
   
