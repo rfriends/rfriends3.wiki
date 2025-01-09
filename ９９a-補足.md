@@ -47,7 +47,7 @@ https://ja.wikipedia.org/wiki/ISO_3166-2:JP
   
 ### JSONエンコード・デコード  
   
-JSONエンコード・デコード：JSON文字列を配列に変換、逆変換 
+JSONエンコード・デコード：JSON文字列を配列に変換、逆変換   
 https://rakko.tools/tools/25/
 
 
