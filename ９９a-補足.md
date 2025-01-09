@@ -42,19 +42,12 @@ http://www.nhk.or.jp/radioondemand/json/index/index.json
   
 https://www.nhk.or.jp/radioondemand/json/0045/bangumi_0045_01.json  
   
-### 地方局番組  
-  
-  
-注目！地方局番組  
-各地域でしか聴くことの出来ない番組が、らじる★らじるの聴き逃しでたっぷり楽しめます。是非、お聴きください！  
-  
-www.nhk.or.jp  
-参考サイト  
-地区番号  
+### 地区番号  
 https://ja.wikipedia.org/wiki/ISO_3166-2:JP  
   
 ### JSONエンコード・デコード  
   
-JSONエンコード・デコード：JSON文字列を配列に変換、逆変換 | ラッコツールズ??  
-左の入力エリアに配列を入力しエンコードボタンをクリックすると、JSON文字列にエンコードします。右の入力エリアにJSON文字列を入力しデコードボタンをクリックすると、配列にデコードします。JSONとは？JavaScript Object Notationの略称であり、XMLなどと同様のテキストベースのデータフォーマット...  
-  
+JSONエンコード・デコード：JSON文字列を配列に変換、逆変換 
+https://rakko.tools/tools/25/
+
+
